@@ -1,0 +1,12 @@
+# Runtime dependencies. Versions were installed and tested together on
+# Windows x64 / CPython 3.12 on 2026-12-21 (see docs/model-selection.md).
+#
+# onnxruntime-directml already contains the ONNX Runtime CPU provider.
+# Do NOT also install the plain "onnxruntime" package: both ship the same
+# "onnxruntime" module and overwrite each other.
+openvino==2026.5.1
+onnxruntime-directml==1.24.4
+opencv-python-headless==4.14.0.94
+numpy==2.5.5
+psutil==7.2.2
+onnx==1.24.0

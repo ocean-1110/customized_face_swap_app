@@ -1,0 +1,18 @@
+# The computer the application is built FOR (the laptop), as described by its
+# owner. Development happens on a different machine, so the hardware module
+# compares whatever machine it runs on against this file and labels every
+# benchmark as TARGET or NON-TARGET. Only TARGET results may drive model and
+# backend selection.
+
+[target]
+os = "Windows 11"
+cpu_match = "i7-11700"          # substring expected in the CPU name
+physical_cores = 8
+logical_processors = 16
+gpu_match = "UHD Graphics 750"  # substring expected in a display adapter name
+ram_gb = 32
+
+[notes]
+cpu = "Intel Core i7-11700 (Rocket Lake): AVX2, AVX-512 and AVX-512 VNNI, so INT8 models can run fast on the CPU."
+gpu = "Intel UHD Graphics 750 (Xe-LP, 32 execution units), shared system memory, DirectX 12 feature level 12_1."
+unavailable = "No NVIDIA CUDA, no TensorRT."

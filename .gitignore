@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Downloaded model weights (large, each under its own license)
+/models/
+# OpenVINO compiled-model cache
+.ov_cache/
+
+# Local, machine-specific output
+reports/*
+!reports/.gitkeep
+config/selected_backend.json
+config/app.toml
+
+# Biometric data never leaves this machine and is never committed
+data/
